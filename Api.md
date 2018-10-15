@@ -52,7 +52,7 @@
 
 ### Request
 
-```
+```json
 {
   "nickname": "MyGameServer",
   "game": "GameName",
@@ -64,7 +64,10 @@
 
 ### Response
 
+```json
+{
+  "pid": #pid,
+  "command": "echo Hello friend"
+}
 ```
-[pid, "echo Hello friend"]
-```
-Where `pid` is the PID of the process or a negative value if an error has been encountered.
+Where `#pid` is the PID of the process.
