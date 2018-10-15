@@ -1,4 +1,4 @@
 # Welcome the Hades wiki !
 
 * [Api documentation](Api)
-* [Games configuration](GamesConfiguration)
+* [Games configuration](Games-Configuration)
