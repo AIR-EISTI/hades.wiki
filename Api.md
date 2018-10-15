@@ -47,3 +47,24 @@
   ]
 }
 ```
+
+## Post /servers
+
+### Request
+
+```
+{
+  "nickname": "MyGameServer",
+  "game": "GameName",
+  "vars": {
+    "a_variable": "friend"
+  }
+}
+```
+
+### Response
+
+```
+[pid, "echo Hello friend"]
+```
+Where `pid` is the PID of the process or a negative value if an error has been encountered.
